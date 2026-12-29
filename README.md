@@ -4,6 +4,14 @@ InsightAI is an enterprise-grade Decision Intelligence Platform designed to empo
 
 ---
 
+## ⚡ Try it as an AI Agent Skill (Free)
+
+Want to use InsightAI's core SQL analytics directly inside **Claude Code, Codex, or Cursor** without installing heavy packages or setting up API keys?
+
+👉 **[InsightAI SQL Analyst on Agensi.io](https://www.agensi.io/skills/insightai-sql-analyst)** — lightweight, pure Python stdlib, strictly read-only (`mode=ro`), zero network access.
+
+---
+
 ## 🏛️ System Architecture
 
 ```mermaid
